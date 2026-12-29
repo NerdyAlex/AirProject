@@ -1,8 +1,33 @@
-# React + Vite
+# Outlet Creation App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A frontend-focused React + Vite project for registering Airtel agent outlets. Functionality is limited, as the focus is on the UI.
 
-Currently, two official plugins are available:
+## Screens
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Dashboard:** approved, declined and pending outlet counts
+- **Agent Details:** phone number (MSISDN), full name, NIN and BVN
+- **Outlet Details:** address, location coordinates, outlet type, site ID and partner deal code
+- **Outlet Checklist:** certificates, exterior and interior checks, and agent photo
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/AP1.png)
+
+### Agent Details
+![Agent Details](screenshots/AP2.png)
+
+### Outlet Details
+![Outlet Details](screenshots/AP3.png)
+
+### Outlet Checklist
+![Outlet Checklist](screenshots/AP4.png)
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the URL shown in the terminal (usually `http://localhost:5173`).
